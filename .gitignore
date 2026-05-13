@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.pth
+checkpoints/
+wandb/
+datasets/
+_renet_ref/
+*.log
+.DS_Store
